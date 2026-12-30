@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ASCENSION</title>
+<meta name="claude:search" content="A personal discipline tracker styled as a spacecraft command center, with a rotating 3D spaceship, planet and astronaut. A person checks off morning, afternoon and night tasks, wins the day with three in each, builds a daily streak, reviews charts and sets goals. Also described as a habit tracker, streak app or daily checklist.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Personal discipline and performance tracking. Win the morning, the afternoon and the night.">
+<meta name="theme-color" content="#050509">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ascension">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./css/app.css">
+</head>
+<body data-q="medium">
+<canvas id="scene" aria-hidden="true"></canvas>
+<svg id="flatart" viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="fa" x2="0" y2="1"><stop stop-color="#e6ebff"/><stop offset="1" stop-color="#4b5478"/></linearGradient></defs><path d="M100 14c10 24 15 52 16 84l66 48v12l-62-14-6 22h-28l-6-22-62 14v-12l66-48c1-32 6-60 16-84z" fill="url(#fa)"/><path d="M100 48c5 9 7 19 7 30H93c0-11 2-21 7-30z" fill="#0B0D17"/><path d="M84 98l-66 48" stroke="#FF2DAA" stroke-width="3"/><path d="M116 98l66 48" stroke="#00BFFF" stroke-width="3"/><path d="M90 168h20l-10 24z" fill="#FF2DAA"/></svg>
+<main>
+  <section id="home" class="page" aria-label="Command Center"></section>
+  <section id="progress" class="page scroll" aria-label="Observatory" hidden></section>
+  <section id="goals" class="page scroll" aria-label="Mission Board" hidden></section>
+  <section id="library" class="page scroll" aria-label="Task Library" hidden></section>
+  <section id="settings" class="page scroll" aria-label="Settings" hidden></section>
+</main>
+<section id="sheet" class="glass" aria-label="Daily checklist" data-snap="collapsed"><div id="peek"></div><div id="list"></div></section>
+<div id="veil" hidden></div>
+<nav id="nav" class="glass shut" aria-label="Main"></nav>
+<div id="menu"></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<div id="boot"><h1>ASCENSION</h1><p class="small" id="bootmsg">Preparing your command center</p></div>
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>
